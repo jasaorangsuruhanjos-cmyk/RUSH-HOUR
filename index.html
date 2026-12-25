@@ -713,7 +713,7 @@ body.jos-order-open .bottom{display:none!important}
 <div class="toast" id="toast"></div>
 <section class="portal-layer" id="josPortalCustomer"><div class="portal-wrap">
 <div class="portal-top"><h2>👤 Akun RUSH HOUR Pelanggan</h2></div>
-<div class="portal-card" id="josCustomerAuthBox"><h3 id="josCustomerAuthTitle">Login Pelanggan RUSH HOUR</h3><form id="josCustomerAuthForm"><div class="hidden" id="josCustomerNameWrap"><label>Nama lengkap</label><input autocomplete="name" id="josCustomerRegName"/></div><label>Email</label><input autocomplete="email" id="josCustomerEmail" required="" type="email"/><label>Password</label><input id="josCustomerPassword" minlength="8" required="" type="password"/><div class="hidden" id="josCustomerWaWrap"><label>Nomor WhatsApp</label><input id="josCustomerWA" placeholder="08xxxxxxxxxx" type="tel"/></div><button type="submit" class="portal-submit" id="josCustomerAuthSubmit">Login Pelanggan RUSH HOUR</button></form><p><a href="#" id="josCustomerToggleAuth">Belum punya akun? Daftar pelanggan</a></p><div class="portal-msg" id="josCustomerAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josCustomerResendVerify" class="portal-submit" style="margin-top:8px">Kirim ulang email verifikasi</button><button type="button" id="josCustomerResetPassword" class="portal-submit" style="margin-top:8px;background:#64748b">Lupa password?</button></div></div>
+<div class="portal-card" id="josCustomerAuthBox"><h3 id="josCustomerAuthTitle">Login Pelanggan RUSH HOUR</h3><p class="portal-note">Bantuan akun RUSH HOUR: <a href="mailto:admin@jasaorangsuruhan.my.id">admin@jasaorangsuruhan.my.id</a></p><form id="josCustomerAuthForm"><div class="hidden" id="josCustomerNameWrap"><label>Nama lengkap</label><input autocomplete="name" id="josCustomerRegName"/></div><label>Email</label><input autocomplete="email" id="josCustomerEmail" required="" type="email"/><label>Password</label><input id="josCustomerPassword" minlength="8" required="" type="password"/><div class="hidden" id="josCustomerWaWrap"><label>Nomor WhatsApp</label><input id="josCustomerWA" placeholder="08xxxxxxxxxx" type="tel"/></div><button type="submit" class="portal-submit" id="josCustomerAuthSubmit">Login Pelanggan RUSH HOUR</button><button type="button" class="portal-submit" id="josCustomerGoogleLogin" style="margin-top:9px;background:#fff;color:#263238;border:1px solid #d5e0e8;display:flex;align-items:center;justify-content:center;gap:10px"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.93c-.58 2.96-2.26 5.48-4.76 7.18l7.73 6C44.4 37.97 46.98 31.8 46.98 24.55Z"/><path fill="#FBBC05" d="M10.53 28.59A14.4 14.4 0 0 1 9.75 24c0-1.59.27-3.13.76-4.59l-7.98-6.19A23.9 23.9 0 0 0 0 24c0 3.87.93 7.54 2.56 10.78l7.97-6.19Z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.9-5.8l-7.73-6c-2.14 1.45-4.89 2.3-8.17 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 43.62 14.62 48 24 48Z"/></svg><span>Masuk dengan Google</span></button></form><p><a href="#" id="josCustomerToggleAuth">Belum punya akun? Daftar pelanggan</a></p><p style="margin:7px 0 0"><a href="#" id="josCustomerResetPassword" style="color:#1456a0;text-decoration:underline;cursor:pointer">Lupa password?</a></p><div class="portal-msg" id="josCustomerAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josCustomerResendVerify" class="portal-submit" style="margin-top:8px" hidden disabled>Kirim ulang email verifikasi</button></div></div>
 </div>
 <div class="portal-card hidden" id="josMitraAuthBox"><h3 id="josMitraAuthTitle">Login Mitra</h3><form id="josMitraAuthForm"><div class="hidden" id="josMitraNameWrap"><label>Nama lengkap</label><input id="josMitraRegName"/></div><label>Email</label><input id="josMitraEmail" required="" type="email"/><label>Password</label><input id="josMitraPassword" minlength="8" required="" type="password"/><button type="submit" class="portal-submit">Login Mitra</button></form><p class="portal-note">Mitra dapat mendaftar dengan email. Setelah verifikasi email, lengkapi profil dan tunggu persetujuan Admin RUSH HOUR.</p><p><a href="#" id="josMitraToggleAuth">Belum punya akun? Daftar mitra</a></p><div class="portal-msg" id="josMitraAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josMitraResendVerify" class="portal-submit" style="margin-top:8px">Kirim ulang email verifikasi</button><button type="button" id="josMitraResetPassword" class="portal-submit" style="margin-top:8px;background:#64748b">Lupa password?</button></div></div>
 <div class="portal-card hidden" id="josAdminAuthBox"><h3>Login Khusus Admin</h3><form id="josAdminAuthForm"><label>Email admin</label><input id="josAdminEmail" required="" type="email"/><label>Password</label><input id="josAdminPassword" required="" type="password"/><button type="submit" class="portal-submit">Masuk Portal Admin</button></form><div class="portal-msg" id="josAdminAuthMsg" role="status">Akses admin hanya diberikan kepada akun yang sudah terdaftar sebagai admin di database.</div></div>
@@ -1450,7 +1450,7 @@ const josDb=window.supabase.createClient(
   {auth:{
     persistSession:true,
     autoRefreshToken:true,
-    detectSessionInUrl:false,
+    detectSessionInUrl:true,
     // Sesi halaman utama hanya untuk pelanggan; tidak berbagi storage dengan portal mitra.
     storageKey:'rushhour-customer-auth'
   }}
@@ -1559,6 +1559,21 @@ async function josCustomerSubmit(e){
   finally{josBusy('josCustomerAuthForm',false);}
 }
 josEl('josCustomerAuthForm').onsubmit=josCustomerSubmit;
+
+async function josCustomerGoogleSignIn(){
+ const button=josEl('josCustomerGoogleLogin');
+ try{
+  button.disabled=true;
+  josMsg('josCustomerAuthMsg','Menghubungkan ke Google...');
+  const {error}=await josDb.auth.signInWithOAuth({provider:'google',options:{redirectTo:location.origin+location.pathname+'#akun'}});
+  if(error)throw error;
+ }catch(err){
+  josMsg('josCustomerAuthMsg','Login Google gagal: '+(err.message||'Silakan coba lagi.'),true);
+  button.disabled=false;
+ }
+}
+josEl('josCustomerGoogleLogin').onclick=josCustomerGoogleSignIn;
+
 
 // Bantuan verifikasi dan pemulihan akun tanpa mengubah/menghapus akun yang sudah ada.
 async function josResendVerification(kind){
@@ -2112,6 +2127,30 @@ async function josAdminLoad(kind){
 async function josAdminSetOrder(id,status){const {error}=await josAdminDb.rpc('jos_admin_set_order_status',{p_order_id:String(id),p_status:status});if(error)alert(error.message);else josAdminLoad('orders');}
 async function josAdminSetMitra(id,status){const {error}=await josAdminDb.from('jos_mitra_profiles').update({status_akun:status}).eq('id',id);if(error)alert(error.message);else josAdminLoad('mitra');}
 josDb.auth.onAuthStateChange((event,session)=>{
+  if(event==='SIGNED_IN' && session?.user){
+    setTimeout(async()=>{
+      try{
+        let user=session.user;
+        const brand=user.user_metadata?.app_brand;
+        if(brand && brand!=='RUSH_HOUR'){
+          await josDb.auth.signOut();
+          josMsg('josCustomerAuthMsg','Akun Google ini terdaftar untuk aplikasi JOS. Gunakan akun RUSH HOUR yang terpisah.',true);
+          return;
+        }
+        if(user.user_metadata?.account_type && user.user_metadata.account_type!=='customer'){
+          await josDb.auth.signOut();
+          josMsg('josCustomerAuthMsg','Akun Google ini bukan akun pelanggan RUSH HOUR.',true);
+          return;
+        }
+        if(!brand){
+          const {data,error}=await josDb.auth.updateUser({data:{...user.user_metadata,account_type:'customer',app_brand:'RUSH_HOUR',source_app:'RUSH_HOUR'}});
+          if(error)throw error;
+          user=data.user||user;
+        }
+        if(josEl('josPortalCustomer')?.classList.contains('open')) await josShowRole(user,'customer');
+      }catch(err){josMsg('josCustomerAuthMsg','Login Google belum berhasil: '+(err.message||'Coba lagi.'),true);}
+    },0);
+  }
   // Jangan memanggil Supabase kembali secara langsung dari callback auth.
   // Penjadwalan ini memberi kesempatan SDK menyelesaikan proses refresh token.
   setTimeout(()=>{

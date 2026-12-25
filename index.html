@@ -2147,7 +2147,9 @@ josDb.auth.onAuthStateChange((event,session)=>{
           if(error)throw error;
           user=data.user||user;
         }
-        if(josEl('josPortalCustomer')?.classList.contains('open')) await josShowRole(user,'customer');
+        josEl('josPortalCustomer')?.classList.add('open');
+        if(typeof josPortalTab==='function')josPortalTab('customer');
+        await josShowRole(user,'customer');
       }catch(err){josMsg('josCustomerAuthMsg','Login Google belum berhasil: '+(err.message||'Coba lagi.'),true);}
     },0);
   }

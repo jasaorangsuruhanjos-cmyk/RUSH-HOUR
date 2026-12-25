@@ -823,7 +823,7 @@ function josGetOrderPricing(option, mitraCount){
  if(installPoints){subtotal=qty<=5?qty*80000:400000+(qty-5)*50000;breakdown=qty<=5?qty+' titik × Rp80.000':'5 titik × Rp80.000 + '+(qty-5)+' titik × Rp50.000';}
  if(serviceName==='Jasa Supir'&&driverDays)breakdown=rupiah(price)+' × '+qty+' hari';
  if(serviceName==='Pindahan & Angkut Barang'){
-  const select=document.getElementById('movingVehicle'),vehicle=select?.value?josMovingTransportLastCalc?.fare:0;
+  const select=document.getElementById('movingVehicle'),vehicle=Number(select?.value||0);
   
   const packing=document.getElementById('movingPacking')?.checked?75000*qty:0;
   subtotal+=vehicle+packing;if(perMitra&&packing)mitraFee+=75000;

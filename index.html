@@ -715,7 +715,7 @@ body.jos-order-open .bottom{display:none!important}
 <div class="portal-top"><h2>👤 Akun RUSH HOUR Pelanggan</h2></div>
 <div class="portal-card" id="josCustomerAuthBox"><h3 id="josCustomerAuthTitle">Login Pelanggan RUSH HOUR</h3><form id="josCustomerAuthForm"><div class="hidden" id="josCustomerNameWrap"><label>Nama lengkap</label><input autocomplete="name" id="josCustomerRegName"/></div><label>Email</label><input autocomplete="email" id="josCustomerEmail" required="" type="email"/><label>Password</label><input id="josCustomerPassword" minlength="8" required="" type="password"/><div class="hidden" id="josCustomerWaWrap"><label>Nomor WhatsApp</label><input id="josCustomerWA" placeholder="08xxxxxxxxxx" type="tel"/></div><button type="submit" class="portal-submit" id="josCustomerAuthSubmit">Login Pelanggan RUSH HOUR</button></form><p><a href="#" id="josCustomerToggleAuth">Belum punya akun? Daftar pelanggan</a></p><div class="portal-msg" id="josCustomerAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josCustomerResendVerify" class="portal-submit" style="margin-top:8px">Kirim ulang email verifikasi</button><button type="button" id="josCustomerResetPassword" class="portal-submit" style="margin-top:8px;background:#64748b">Lupa password?</button></div></div>
 </div>
-<div class="portal-card hidden" id="josMitraAuthBox"><h3 id="josMitraAuthTitle">Login Mitra</h3><form id="josMitraAuthForm"><div class="hidden" id="josMitraNameWrap"><label>Nama lengkap</label><input id="josMitraRegName"/></div><label>Email</label><input id="josMitraEmail" required="" type="email"/><label>Password</label><input id="josMitraPassword" minlength="8" required="" type="password"/><button type="submit" class="portal-submit">Login Mitra</button></form><p class="portal-note">Mitra dapat mendaftar dengan email. Setelah verifikasi email, lengkapi profil dan tunggu persetujuan Admin JOS.</p><p><a href="#" id="josMitraToggleAuth">Belum punya akun? Daftar mitra</a></p><div class="portal-msg" id="josMitraAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josMitraResendVerify" class="portal-submit" style="margin-top:8px">Kirim ulang email verifikasi</button><button type="button" id="josMitraResetPassword" class="portal-submit" style="margin-top:8px;background:#64748b">Lupa password?</button></div></div>
+<div class="portal-card hidden" id="josMitraAuthBox"><h3 id="josMitraAuthTitle">Login Mitra</h3><form id="josMitraAuthForm"><div class="hidden" id="josMitraNameWrap"><label>Nama lengkap</label><input id="josMitraRegName"/></div><label>Email</label><input id="josMitraEmail" required="" type="email"/><label>Password</label><input id="josMitraPassword" minlength="8" required="" type="password"/><button type="submit" class="portal-submit">Login Mitra</button></form><p class="portal-note">Mitra dapat mendaftar dengan email. Setelah verifikasi email, lengkapi profil dan tunggu persetujuan Admin RUSH HOUR.</p><p><a href="#" id="josMitraToggleAuth">Belum punya akun? Daftar mitra</a></p><div class="portal-msg" id="josMitraAuthMsg" role="status"></div><div class="auth-recovery-actions"><button type="button" id="josMitraResendVerify" class="portal-submit" style="margin-top:8px">Kirim ulang email verifikasi</button><button type="button" id="josMitraResetPassword" class="portal-submit" style="margin-top:8px;background:#64748b">Lupa password?</button></div></div>
 <div class="portal-card hidden" id="josAdminAuthBox"><h3>Login Khusus Admin</h3><form id="josAdminAuthForm"><label>Email admin</label><input id="josAdminEmail" required="" type="email"/><label>Password</label><input id="josAdminPassword" required="" type="password"/><button type="submit" class="portal-submit">Masuk Portal Admin</button></form><div class="portal-msg" id="josAdminAuthMsg" role="status">Akses admin hanya diberikan kepada akun yang sudah terdaftar sebagai admin di database.</div></div>
 
 <div class="portal-card hidden" id="josCustomerProfileBox">
@@ -755,7 +755,7 @@ body.jos-order-open .bottom{display:none!important}
 </div>
 
 <div class="portal-card hidden" id="josMitraProfileBox"><h3>Portal Mitra</h3><p id="josMitraProfileStatus">Lengkapi pendaftaran mitra.</p><form id="josMitraProfileForm"><label>Nama lengkap</label><input id="josMitraFullName" required=""/><label>WhatsApp</label><input id="josMitraFullWA" required=""/><label>Alamat domisili</label><textarea id="josMitraAddress" required=""></textarea><label>Kota/Kabupaten</label><input id="josMitraCity" required=""/><label>Keahlian layanan</label><input id="josMitraSkills" placeholder="Contoh: Cleaning, Pindahan, TKBM" required=""/><label>Pengalaman</label><textarea id="josMitraExperience"></textarea><button class="portal-submit">Simpan pendaftaran mitra</button></form><div class="hidden" id="josMitraDash"><h3>Orderan tersedia</h3><div class="portal-list" id="josMitraAvailable"></div><h3>Orderan saya</h3><div class="portal-list" id="josMitraMine"></div></div><button class="portal-submit" onclick="josPortalLogout()">Keluar dari akun mitra</button></div>
-<div class="portal-card hidden" id="josAdminDashboard"><h3>Dashboard Admin JOS</h3><div class="portal-actions"><button onclick="josAdminLoad('orders')">Semua Pesanan</button><button onclick="josAdminLoad('mitra')">Pendaftaran Mitra</button></div><div class="portal-list" id="josAdminData"></div><button class="portal-submit" onclick="josPortalLogout()">Keluar dari admin</button></div>
+<div class="portal-card hidden" id="josAdminDashboard"><h3>Dashboard Admin RUSH HOUR</h3><div class="portal-actions"><button onclick="josAdminLoad('orders')">Semua Pesanan</button><button onclick="josAdminLoad('mitra')">Pendaftaran Mitra</button></div><div class="portal-list" id="josAdminData"></div><button class="portal-submit" onclick="josPortalLogout()">Keluar dari admin</button></div>
 </div></section>
 <section class="portal-layer" id="josPortalOrders"><div class="portal-wrap"><div class="portal-top"><h2>📦 Pesanan Saya</h2></div><div class="portal-card"><div class="portal-msg" id="josOrdersPortalMessage">Silakan login sebagai pelanggan untuk melihat pesanan.</div><div id="josCustomerHistoryDates" class="jos-customer-history-dates" aria-label="Pilih tanggal riwayat pesanan"></div><div class="portal-list" id="josCustomerOrdersList"></div><div id="josOrdersAuthInvite" class="orders-auth-invite"><strong>Ingin melihat riwayat pesanan Anda?</strong><p>Silakan daftar atau login terlebih dahulu untuk melihat riwayat dan perkembangan pesanan JOS.</p><button type="button" class="portal-submit" onclick="openJosPortal('customer')">Daftar / Login Pelanggan RUSH HOUR</button></div></div></div></section>
 <!-- CATATAN INTEGRASI: file ini memakai nama kolom orders huruf kecil snake_case
@@ -1822,13 +1822,13 @@ async function josLoadMitraProfile(user){
     }else{
       josEl('josMitraProfileForm').classList.remove('hidden');
       josEl('josMitraDash').classList.add('hidden');
-      josMsg('josMitraProfileStatus','Status akun: '+(data.status_akun||'menunggu_persetujuan')+'. Menunggu persetujuan Admin JOS.');
+      josMsg('josMitraProfileStatus','Status akun: '+(data.status_akun||'menunggu_persetujuan')+'. Menunggu persetujuan Admin RUSH HOUR.');
     }
   }else{
     josEl('josMitraProfileForm').classList.remove('hidden');
     josEl('josMitraDash').classList.add('hidden');
     josEl('josMitraFullName').value=user.user_metadata?.full_name||'';
-    josMsg('josMitraProfileStatus','Lengkapi profil mitra. Setelah disimpan, status menunggu persetujuan Admin JOS.');
+    josMsg('josMitraProfileStatus','Lengkapi profil mitra. Setelah disimpan, status menunggu persetujuan Admin RUSH HOUR.');
   }
 }
 
@@ -1848,7 +1848,7 @@ josEl('josMitraProfileForm').onsubmit=async e=>{
     };
     const {error}=await josMitraDb.from('jos_mitra_profiles').upsert(payload,{onConflict:'id'});
     if(error)throw error;
-    josMsg('josMitraProfileStatus','Pendaftaran mitra berhasil dikirim. Status menunggu persetujuan Admin JOS.');
+    josMsg('josMitraProfileStatus','Pendaftaran mitra berhasil dikirim. Status menunggu persetujuan Admin RUSH HOUR.');
     await josLoadMitraProfile(user);
   }catch(err){josMsg('josMitraProfileStatus','Gagal menyimpan profil: '+err.message,true);}
   finally{submit.disabled=false;submit.textContent='Simpan pendaftaran mitra';}
@@ -1982,7 +1982,7 @@ async function josSubmitPaymentProof(orderId,inputId,button){
    await josDb.storage.from('payment-proofs').remove([path]).catch(()=>{});
    throw error;
   }
-  alert('Bukti pembayaran berhasil dikirim. Menunggu konfirmasi admin JOS.');
+  alert('Bukti pembayaran berhasil dikirim. Menunggu konfirmasi admin RUSH HOUR.');
   await josLoadCustomerOrders();
  }catch(e){
   alert('Bukti pembayaran belum berhasil dikirim: '+(e.message||'Periksa koneksi dan coba lagi.'));
@@ -2079,11 +2079,11 @@ async function josLoadCustomerOrders(){
    if(i===2)extra=mitraProfiles;
    if(i===3&&hasMitra&&!verified&&!awaitingAdmin){
     const total=payment?.total_tagihan??o.harga_jasa??0;
-    extra=`<div class="jos-pay-panel"><b>Total tagihan: ${safe(rupiah(total))}</b><p>Silakan lakukan pembayaran melalui QRIS resmi JOS.</p><button type="button" class="jos-qris-open" onclick="josOpenPhoto('https://raw.githubusercontent.com/jasaorangsuruhanjos-cmyk/BOKING/main/qris-jos.png')" aria-label="Perbesar QRIS JOS"><img src="https://raw.githubusercontent.com/jasaorangsuruhanjos-cmyk/BOKING/main/qris-jos.png" alt="QRIS resmi JOS"><span>Ketuk untuk perbesar QRIS</span></button><label style="display:block;margin:10px 0 6px;font-weight:800">Unggah foto bukti pembayaran</label><input id="josProof-${safe(o.id)}" type="file" accept="image/jpeg,image/png,image/webp" style="width:100%;font-size:12px"><button type="button" onclick="josSubmitPaymentProof('${safe(o.id)}','josProof-${safe(o.id)}',this)" style="margin-top:10px;border:0;border-radius:10px;padding:11px 14px;background:#f28a22;color:#fff;font-weight:850">Kirim bukti pembayaran</button><small style="display:block;margin-top:7px;color:#718398">Pembayaran QRIS diverifikasi manual oleh Admin JOS.</small></div>`;
+    extra=`<div class="jos-pay-panel"><b>Total tagihan: ${safe(rupiah(total))}</b><p>Silakan lakukan pembayaran melalui QRIS resmi JOS.</p><button type="button" class="jos-qris-open" onclick="josOpenPhoto('https://raw.githubusercontent.com/jasaorangsuruhanjos-cmyk/BOKING/main/qris-jos.png')" aria-label="Perbesar QRIS JOS"><img src="https://raw.githubusercontent.com/jasaorangsuruhanjos-cmyk/BOKING/main/qris-jos.png" alt="QRIS resmi JOS"><span>Ketuk untuk perbesar QRIS</span></button><label style="display:block;margin:10px 0 6px;font-weight:800">Unggah foto bukti pembayaran</label><input id="josProof-${safe(o.id)}" type="file" accept="image/jpeg,image/png,image/webp" style="width:100%;font-size:12px"><button type="button" onclick="josSubmitPaymentProof('${safe(o.id)}','josProof-${safe(o.id)}',this)" style="margin-top:10px;border:0;border-radius:10px;padding:11px 14px;background:#f28a22;color:#fff;font-weight:850">Kirim bukti pembayaran</button><small style="display:block;margin-top:7px;color:#718398">Pembayaran QRIS diverifikasi manual oleh Admin RUSH HOUR.</small></div>`;
    }
    if(i===3&&rejected)extra=`<div class="jos-pay-status">Bukti pembayaran sebelumnya ditolak. Silakan unggah ulang bukti pembayaran yang benar.${payment?.catatan_admin?'<br>Catatan admin: '+safe(payment.catatan_admin):''}</div>`;
-   if(i===4&&awaitingAdmin)extra='<div class="jos-pay-status">Bukti pembayaran sudah dikirim. Mohon tunggu CS/Admin JOS memeriksa pembayaran Anda.</div>';
-   if(i===5&&verified)extra='<div class="jos-pay-status jos-pay-ok">Pembayaran telah diverifikasi Admin JOS.</div>';
+   if(i===4&&awaitingAdmin)extra='<div class="jos-pay-status">Bukti pembayaran sudah dikirim. Mohon tunggu CS/Admin RUSH HOUR memeriksa pembayaran Anda.</div>';
+   if(i===5&&verified)extra='<div class="jos-pay-status jos-pay-ok">Pembayaran telah diverifikasi Admin RUSH HOUR.</div>';
    if(i>=6&&i<=8)extra+=evidenceForStep(i);
    return `<li class="${done?'done':active?'done current':''}"><span class="step-dot">${done?'✓':active?'●':i+1}</span><div class="order-step-content"><span>${label}</span>${extra}</div></li>`;
   }).join('');
@@ -2398,6 +2398,7 @@ josLoadCustomerOrders=async function(){
 })();
 </script>
 
+<script src="rushhour-customer-notifications.js?v=20261225-1"></script>
 </body>
 
 

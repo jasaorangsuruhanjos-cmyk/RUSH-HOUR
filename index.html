@@ -1541,7 +1541,7 @@ async function josCustomerSubmit(e){
       if(!phone)throw Error('Nomor WhatsApp wajib diisi.');
       const {data,error}=await josDb.auth.signUp({email,password,options:{
         data:{full_name:fullName,phone,account_type:'customer',app_brand:'RUSH_HOUR',source_app:'RUSH_HOUR'},
-        emailRedirectTo:'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#akun'
+        emailRedirectTo:'https://rushhour.jasaorangsuruhan.my.id/#akun'
       }});
       if(error)throw error;
       josMsg('josCustomerAuthMsg',data.session?'Akun pelanggan berhasil dibuat dan sudah login.':'Pendaftaran berhasil. Periksa email verifikasi, lalu login kembali.');
@@ -1583,8 +1583,8 @@ async function josResendVerification(kind){
   const msgId=isCustomer?'josCustomerAuthMsg':'josMitraAuthMsg';
   const btn=josEl(isCustomer?'josCustomerResendVerify':'josMitraResendVerify');
   const redirectTo=isCustomer
-    ?'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#akun'
-    :'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#mitra';
+    ?'https://rushhour.jasaorangsuruhan.my.id/#akun'
+    :'https://rushhour.jasaorangsuruhan.my.id/#mitra';
   if(!email){josMsg(msgId,'Masukkan email terlebih dahulu.',true);return;}
   if(btn){btn.disabled=true;btn.textContent='Mengirim...';}
   try{
@@ -1600,8 +1600,8 @@ async function josResetPassword(kind){
   const email=josVal(isCustomer?'josCustomerEmail':'josMitraEmail').toLowerCase();
   const msgId=isCustomer?'josCustomerAuthMsg':'josMitraAuthMsg';
   const redirectTo=isCustomer
-    ?'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#akun'
-    :'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#mitra';
+    ?'https://rushhour.jasaorangsuruhan.my.id/#akun'
+    :'https://rushhour.jasaorangsuruhan.my.id/#mitra';
   if(!email){josMsg(msgId,'Isi email akun terlebih dahulu, lalu tekan Lupa password?',true);return;}
   try{
     const {error}=await client.auth.resetPasswordForEmail(email,{redirectTo});
@@ -1624,7 +1624,7 @@ async function josMitraSubmit(e){
       if(!josVal('josMitraRegName'))throw Error('Nama lengkap wajib diisi.');
       const {data,error}=await josMitraDb.auth.signUp({email,password,options:{
         data:{full_name:josVal('josMitraRegName'),account_type:'mitra',app_brand:'RUSH_HOUR',source_app:'RUSH_HOUR'},
-        emailRedirectTo:'https://jasaorangsuruhan.my.id/RUSH_HOUR_PELANGGAN.html#mitra'
+        emailRedirectTo:'https://rushhour.jasaorangsuruhan.my.id/#mitra'
       }});
       if(error)throw error;
       josMsg('josMitraAuthMsg',data.session?'Akun mitra dibuat. Silakan lengkapi profil dan tunggu persetujuan admin.':'Pendaftaran akun mitra berhasil. Verifikasi email terlebih dahulu, lalu login melalui Portal Mitra.');

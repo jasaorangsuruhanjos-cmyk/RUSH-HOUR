@@ -1,0 +1,12 @@
+table,rls_enabled,estimated_rows
+public.profiles,true,0
+public.jos_admin_users,true,0
+public.jos_mitra_profiles,true,0
+public.orders,true,0
+public.jos_order_mitra,true,0
+public.order_customer_media,true,0
+public.order_evidence,true,0
+public.jos_order_payments,true,0
+public.jos_order_live_locations,true,0
+public.jos_customer_notifications,true,0
+public.jos_mitra_notifications,true,0
